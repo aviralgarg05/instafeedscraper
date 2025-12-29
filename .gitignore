@@ -1,0 +1,23 @@
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+
+# Video files (large, should not be in git)
+superyou_videos/*.mp4
+superyou_videos/*.webm
+superyou_videos/*.mov
+
+# Sensitive files
+*.pem
+shared_key.pem
+
+# OS files
+.DS_Store
+
+# Temp files
+/tmp/
+*.tmp
+
+# HTML source files (scraped content)
+*_source*.html
